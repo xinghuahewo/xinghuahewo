@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3e1c7">
+  <title>Botong · AI 学伴与 BGP 路由观测</title>
+  <meta name="description" content="我是 Botong。这里记录了我参与的 DeepTutor 学伴开发，以及用 BGPAgent 查询和分析公网路由变化的工作。">
+  <link rel="icon" type="image/svg+xml" href="./art/peak.svg">
+  <link rel="canonical" href="https://xinghuahewo.github.io/xinghuahewo/">
+  <meta property="og:title" content="Botong · AI 学伴与 BGP 路由观测">
+  <meta property="og:description" content="从 DeepTutor 的学习约定，到 BGPAgent 的路由观测。">
+  <meta property="og:image" content="https://xinghuahewo.github.io/xinghuahewo/art/river.webp">
+  <link rel="preload" href="./fonts/caslon.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/song.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./landscape.css">
+  <script defer src="./landscape.js"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
+    <symbol id="view" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5M5 16l5-7 4 5 2-3 3 5"/><circle cx="16" cy="8" r=".8" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M4 4l16 16M4 20 20 4"/></symbol>
+    <symbol id="book" viewBox="0 0 26 26"><path d="M13 7Q9 4 2 5v15q6-1 11 2 5-3 11-2V5Q17 4 13 7Zm0 0v15M5 9q2-.3 5 1m-5 3q2-.4 5 1m6-4q3-1.3 5-1m-5 5q3-1.4 5-1"/></symbol>
+    <symbol id="network" viewBox="0 0 26 26"><circle cx="5" cy="17" r="3"/><circle cx="13" cy="6" r="3"/><circle cx="21" cy="18" r="3"/><path d="m6.8 14.6 4.4-6.2m3.5.2 4.6 7M8 17.2l10 .6"/></symbol>
+  </svg>
+  <header>
+    <a class="signature" href="#home" aria-label="xinghuahewo，回到首页"><img src="./art/peak.svg" width="48" height="36" alt="">xinghuahewo</a>
+    <div class="actions">
+      <button id="gallery" type="button" hidden aria-pressed="false"><svg class="icon"><use href="#view"/></svg><span>赏画</span></button>
+      <a class="github" href="https://github.com/xinghuahewo" target="_blank" rel="noopener">GitHub <svg class="icon"><use href="#out"/></svg></a>
+    </div>
+  </header>
+  <main>
+    <section id="home" aria-labelledby="title">
+      <img class="scene" src="./art/river.webp" alt="江上初晴。青山浮出云雾，红日映着江面，舟人撑篙而行。" width="1672" height="941" fetchpriority="high">
+      <div class="copy">
+        <h1 id="title">Botong<img class="seal" src="./art/seal-0.svg" alt="" width="44" height="84"></h1>
+        <p class="intro">我开发 AI 学伴，也研究 BGP 路由。</p>
+        <nav class="projects" aria-label="两个项目">
+          <a href="#deeptutor"><svg class="icon"><use href="#book"/></svg><span>DeepTutor</span><small>AI 学伴</small><svg class="icon arrow"><use href="#down"/></svg></a>
+          <a href="#bgpagent"><svg class="icon"><use href="#network"/></svg><span>BGPAgent</span><small>路由观测</small><svg class="icon arrow"><use href="#down"/></svg></a>
+        </nav>
+      </div>
+    </section>
+    <section id="deeptutor" aria-labelledby="tutor-title">
+      <img class="scene" src="./art/study.webp" alt="溪山书院。石桥跨过山涧，松下书斋里一盏灯亮着。" width="1672" height="941" fetchpriority="low">
+      <div class="copy">
+        <h2 id="tutor-title">DeepTutor<img class="seal" src="./art/seal-1.svg" alt="" width="44" height="84"></h2>
+        <p class="lead">「今晚跳过，明天继续。」</p>
+        <p class="story">我参与开发了学伴的私聊和消息调度。约好每天练一题后，你可以直接在对话里改时间，也可以只跳过今晚。</p>
+        <nav class="links" aria-label="我提交的 DeepTutor 代码">
+          <a href="https://github.com/HKUDS/DeepTutor/pull/3558">私聊接入</a>
+          <a href="https://github.com/HKUDS/DeepTutor/pull/3559">消息调度</a>
+          <a href="https://github.com/HKUDS/DeepTutor/pull/3560">约定管理</a>
+        </nav>
+        <a class="repo" href="https://github.com/HKUDS/DeepTutor">查看 DeepTutor 仓库 <svg class="icon"><use href="#out"/></svg></a>
+      </div>
+    </section>
+    <section id="bgpagent" aria-labelledby="agent-title">
+      <img class="scene" src="./art/night.webp" alt="江城夜航。月亮升起，群山下的万家灯火倒映在江水里。" width="1672" height="941" fetchpriority="low">
+      <div class="copy">
+        <h2 id="agent-title">BGPAgent<img class="seal" src="./art/seal-2.svg" alt="" width="44" height="84"></h2>
+        <p class="lead">「路由撤回比上小时多了多少？」</p>
+        <p class="story">我为 Domeye 开发了问数服务。你可以比较两个时段内 BGP 采集器记录的路由通告和撤回数量，核对数据来源，再把分析结果整理成图文报告。</p>
+        <nav class="links" aria-label="BGP 路由观测相关代码">
+          <a href="https://github.com/xinghuahewo/domeye_new">Domeye</a>
+          <a href="https://github.com/xinghuahewo/bgpAgent/tree/main/apps/agent">问数服务</a>
+          <a href="https://github.com/xinghuahewo/bgpAgent/tree/main/apps/agent/reporting">报告生成</a>
+        </nav>
+        <a class="repo" href="https://github.com/xinghuahewo/bgpAgent">查看 BGPAgent 仓库 <svg class="icon"><use href="#out"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <nav class="chapters" aria-label="切换画卷">
+    <a href="#home" aria-label="江上初晴，首页" aria-current="location">江上初晴</a>
+    <a href="#deeptutor" aria-label="溪山书院，DeepTutor">溪山书院</a>
+    <a href="#bgpagent" aria-label="江城夜航，BGPAgent">江城夜航</a>
+  </nav>
+</body>
+</html>
