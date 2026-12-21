@@ -1,16 +1,29 @@
-<picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/cover-dark-mobile.svg">
-  <source media="(max-width: 640px)" srcset="./assets/cover-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/cover-dark.svg">
-  <img src="./assets/cover-light.svg" width="100%" alt="Botong · AI 学伴与 BGP 路由观测">
-</picture>
+<div>
+  <a href="https://xinghuahewo.github.io/xinghuahewo/"><picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/opening-night-small.webp">
+    <source media="(max-width: 640px)" srcset="./assets/opening-day-small.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/opening-night.webp">
+    <img width="100%" align="middle" src="./assets/opening-day.webp" alt="开源与研究 · 进入山水主页">
+  </picture></a>
+  <a href="https://xinghuahewo.github.io/xinghuahewo/#deeptutor"><picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/deeptutor-night-small.webp">
+    <source media="(max-width: 640px)" srcset="./assets/deeptutor-day-small.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/deeptutor-night.webp">
+    <img width="100%" align="middle" src="./assets/deeptutor-day.webp" alt="DeepTutor · AI 学伴的私聊接入、消息调度与学习约定管理">
+  </picture></a>
+  <a href="https://xinghuahewo.github.io/xinghuahewo/#bgpagent"><picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/bgpagent-night-small.webp">
+    <source media="(max-width: 640px)" srcset="./assets/bgpagent-day-small.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bgpagent-night.webp">
+    <img width="100%" align="middle" src="./assets/bgpagent-day.webp" alt="BGPAgent · BGP 观测数据查询、来源核对与报告生成">
+  </picture></a>
+</div>
 
-### [DeepTutor](https://github.com/HKUDS/DeepTutor) · AI 学伴
+<details>
+<summary>项目源码与贡献记录</summary>
 
-我参与开发了学伴的[私聊功能](https://github.com/HKUDS/DeepTutor/pull/3558)、[消息调度](https://github.com/HKUDS/DeepTutor/pull/3559)和[约定管理](https://github.com/HKUDS/DeepTutor/pull/3560)。<br>
-和学伴约好每天练一题后，临时说一句「今晚跳过」，它就会等到明天再出题。
+**[DeepTutor](https://github.com/HKUDS/DeepTutor)**　[私聊接入](https://github.com/HKUDS/DeepTutor/pull/3558) · [消息调度](https://github.com/HKUDS/DeepTutor/pull/3559) · [学习约定](https://github.com/HKUDS/DeepTutor/pull/3560)
 
-### [BGPAgent](https://github.com/xinghuahewo/bgpAgent) · BGP 路由观测
+**[BGPAgent](https://github.com/xinghuahewo/bgpAgent)**　[Domeye](https://github.com/xinghuahewo/domeye_new) · [问数服务](https://github.com/xinghuahewo/bgpAgent/tree/main/apps/agent) · [报告生成](https://github.com/xinghuahewo/bgpAgent/tree/main/apps/agent/reporting)
 
-我为 [Domeye](https://github.com/xinghuahewo/domeye_new) 开发了[问数服务](https://github.com/xinghuahewo/bgpAgent/tree/main/apps/agent)，支持连续追问、核对数据来源和生成图文报告。<br>
-比如，你可以问「和前一小时相比，采集器记录的路由撤回数量有什么变化？」
+</details>

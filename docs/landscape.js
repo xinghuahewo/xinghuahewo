@@ -13,7 +13,7 @@ function updatePage() {
   if (index < 0 || document.body.dataset.view === pages[index].id) return;
   current = index;
   document.body.dataset.view = pages[index].id;
-  theme.content = ['#f4e3cc', '#f5e9d7', '#172f42'][index];
+  theme.content = ['#ccefe8', '#ddf4ef', '#073738'][index];
   chapters.forEach((link, i) => {
     if (index === i) link.setAttribute('aria-current', 'location');
     else link.removeAttribute('aria-current');
