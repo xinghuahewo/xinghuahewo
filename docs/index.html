@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>开源项目 · DeepTutor 与 BGPAgent</title>
-  <meta name="description" content="DeepTutor 学伴的私聊接入与消息调度，BGPAgent 的路由数据查询与报告生成。">
+  <meta name="description" content="DeepTutor 的跨端 AI 学伴运行时支持主动跟进与任务恢复。BGPAgent 自主编写并执行代码，分析公网路由异常，生成可核对数据来源的图文报告。">
   <link rel="canonical" href="https://xinghuahewo.github.io/xinghuahewo/">
   <style>
     :root {
@@ -54,19 +54,23 @@
   <main>
     <section id="deeptutor">
       <h2><a href="https://github.com/HKUDS/DeepTutor">DeepTutor</a></h2>
-      <p>AI 学伴支持微信和飞书私聊，按学习约定发送提醒。用户消息和定时任务共用一个收件箱，同一频道内优先处理用户消息。</p>
+      <p>为拥有 6.8 万 GitHub Stars 的 DeepTutor 设计并实现跨端 AI 学伴运行时。网页、微信和飞书共用同一套对话与任务调度机制，让学伴在对话结束后仍能按约定主动跟进。</p>
+      <p>将回复生成、网页发布和消息投递拆成三个可独立恢复的阶段。服务重启后，调度器核对消息记录和投递回执，从上次中断的阶段继续执行，避免重复投递已确认送达的消息。</p>
       <nav aria-label="DeepTutor 代码贡献">
-        <a href="https://github.com/HKUDS/DeepTutor/pull/3558">私聊接入</a>
-        <a href="https://github.com/HKUDS/DeepTutor/pull/3559">消息调度</a>
-        <a href="https://github.com/HKUDS/DeepTutor/pull/3560">学习约定</a>
+        <a href="https://github.com/HKUDS/DeepTutor/pull/3558">学伴运行时</a>
+        <a href="https://github.com/HKUDS/DeepTutor/pull/3559">调度与恢复</a>
+        <a href="https://github.com/HKUDS/DeepTutor/pull/3560">主动跟进</a>
+        <a href="https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+is%3Amerged+author%3Axinghuahewo">上游已合并 10 个 PR</a>
       </nav>
     </section>
     <section id="bgpagent">
       <h2><a href="https://github.com/xinghuahewo/bgpAgent">BGPAgent</a></h2>
-      <p>用自然语言查询 Domeye 的 BGP 观测数据，比较不同时段采集器记录的路由通告和撤回数量，生成附有数据来源的图文报告。</p>
+      <p>为 Domeye 构建公网 BGP 异常分析智能体。收到自然语言问题后，智能体通过三个核心工具查阅指标定义、从 41 个只读接口中选择数据源，并在 QuickJS 沙箱中运行自己编写的分析代码。</p>
+      <p>复盘路由异常时，智能体可以对比事发前后采集器记录的路由通告和撤回数量，找出变化最大的自治系统。生成的图文报告保留查询结果与引用来源，便于逐项核对。</p>
       <nav aria-label="BGPAgent 项目代码">
         <a href="https://github.com/xinghuahewo/domeye_new">Domeye</a>
         <a href="https://github.com/xinghuahewo/bgpAgent/tree/main/apps/agent">问数服务</a>
+        <a href="https://github.com/xinghuahewo/bgpAgent/blob/main/apps/agent/runtime/executor.mjs">代码沙箱</a>
         <a href="https://github.com/xinghuahewo/bgpAgent/tree/main/apps/agent/reporting">报告生成</a>
       </nav>
     </section>
